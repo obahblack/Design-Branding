@@ -1,4 +1,4 @@
-# DesignOS brand website
+# Diart brand website
 
 Static HTML/CSS/JS. Run `python3 -m http.server 4173 --directory dist` from this directory. No build dependencies.
 

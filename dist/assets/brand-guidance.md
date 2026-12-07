@@ -1,6 +1,6 @@
-# DesignOS brand direction · Draft v0.1
+# Diart brand direction · Draft v0.1
 
-DesignOS is a temporary name for an AI creative workspace for designs, images, artifacts and brand exploration. The logo is explicitly a placeholder. Do not treat the mark or name as final.
+Diart is a temporary name for an AI creative workspace for designs, images, artifacts and brand exploration. The logo is explicitly a placeholder. Do not treat the mark or name as final.
 
 ## Idea
 Room for ideas. Structure for the work; space for the unexpected.
