@@ -1,0 +1,37 @@
+[
+  [
+    "ui-finance-accounts",
+    "Generate a new Accounts screen for the exact same Meridian fintech application shown in the reference. Keep the left sidebar, logo, font scale, warm white canvas, neutral thin borders and violet primary buttons identical. Accounts selected in sidebar. Page heading 'Your accounts'. Summary total balance $84,230.50. Three polished account cards Checking $42,680, Savings $31,550, Business $10,000. Below detailed account balance history small line chart and account details panel and recent transfers table. High quality realistic polished product screen, actual flat UI edge-to-edge,1536x1024. Same design family, no device or external mockup.",
+    true
+  ],
+  [
+    "ui-finance-payments",
+    "Generate a new Payments screen for exact same Meridian fintech app in reference. Identical logo, sidebar width, typography, warmwhite neutral subtle borders and violet action buttons. Payments selected. Page heading 'Move money, simply.' A refined Send payment form recipient, account, amount, note with a Send payment button. Beside it a tidy list of saved recipients with avatars and a scheduled payments list. Bottom recent payments table. Clear information hierarchy, professional real product interface, flat edge-to-edge1536x1024, no mockup. Consistent with reference, no purple outlines except focused button.",
+    true
+  ],
+  [
+    "ui-finance-insights",
+    "Generate a new Spending insights screen of same Meridian fintech application from reference. Preserve Meridian logo, sidebar, type scale, warm white, violet accents, neutral1pxborders. Overview/insights navigation appropriate. Heading 'Know where it goes.' Total spending $4,380.20 with subtle comparison. Professional category bars with restrained colors, elegant donut breakdown, monthly comparison bar chart, budget progress cards. Meaningful realistic labels and tidy whitespace, exact same design system asreference,1536x1024 flat edge-to-edge app UI no device or mockup.",
+    true
+  ],
+  [
+    "campaign-coffee",
+    "Finished square social marketing graphic for fictional coffee brand DAYBREAK. Entire raster is publish-ready design with all type baked in, no device/UI/frame. Warm orange and espresso brown, huge chunky cream typography 'MAKE MORNINGS MATTER.' Organic paper grain, high-quality coffee bag and ceramic cup cutouts arranged with a small cream sun motif. Small DAYBREAK wordmark at top, footer 'SMALL BATCH. BIG START.' and 'MEET YOUR DAILY BLEND →'. Beautiful complete professional graphic design, distinctive composition, no tilted canvas, no plain photo with separate caption.",
+    false
+  ],
+  [
+    "campaign-event",
+    "Finished square graphic design poster for fictional creative design event FORM / FORWARD. Electric purple #6646D8, white and coral. Huge staggered precision Swiss typography 'IDEAS INTO MOTION.' A beautiful chrome sculptural ribbon integrated with typographic composition. Date 'JUNE 14—15', footer 'TALKS. WORKSHOPS. NEW PERSPECTIVES.' and 'RESERVE YOUR PLACE ↗'. Professional publish-ready social graphic all text rendered insideimage, no UI/device/mockup/frame. Strong visual hierarchy, not an abstract backgroundphoto.",
+    false
+  ],
+  [
+    "campaign-travel",
+    "Finished square travel marketing graphic for fictional boutique destination CASA SOL. Distinct refined editorial collage: terracotta, butter yellow and skyblue, beautiful small inset coastal building photo framed by clean geometry, giant sophisticated serif headline 'A LITTLE FURTHER FROM EVERYDAY.' CASA SOL wordmark, lower copy 'SLOW DAYS. OPEN DOORS.' and 'DISCOVER YOUR STAY →'. Intentional art-directed complete advertising layout, typography part of image, premium agency graphic design, no social frame, no device or tiltedcanvas.",
+    false
+  ],
+  [
+    "campaign-fitness",
+    "Finished square bold fitness studio marketing graphic for fictional brand PACE. Charcoal and vivid coral orange with cream. Condensed oversized typographic headline 'FIND YOUR NEXT GEAR.' Dynamic cutout athlete running integrated with vertical typographic structure, editorial crop, geometric motion lines, small PACE wordmark, bottom 'MOVE WITH PURPOSE.' / 'JOIN THE NEXT SESSION ↗'. Distinct highquality graphic design with complete copy built in, publish-ready social campaign image, no device/UI/frame, no plain backgroundphoto.",
+    false
+  ]
+]

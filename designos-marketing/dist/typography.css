@@ -1,0 +1,21 @@
+/* Desktop marketing copy. Embedded product previews retain their own scale. */
+@media (min-width: 1024px) {
+  body { font-size: 16px; }
+  .nav-links, .nav-links a, .nav-actions .btn,
+  .btn, .text-button, .text-link,
+  .feature-small p, .workflow-card > p, .editorial-features p,
+  .ui-example-copy p, .image-to-build p, .product-bridge p,
+  .price-top > p, .price-card li, .price-card .btn,
+  .faq-list summary, .faq-list details > p,
+  .story-person > span, .story-person strong,
+  .footer-main p, .footer-main strong,
+  .footer-main > div > a:not(.brand), .footer-news input,
+  .footer-bottom, .footer-bottom a {
+    font-size: 16px;
+  }
+  .hero-copy > p, .hero-studio-heading p,
+  .section-heading > p, .center-heading > p,
+  .hero-launch .center-heading > p, .faq-heading > p {
+    font-size: 18px;
+  }
+}

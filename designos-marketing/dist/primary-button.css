@@ -1,0 +1,7 @@
+@property --button-light-angle{syntax:'<angle>';initial-value:0deg;inherits:false}
+.btn.primary{position:relative;isolation:isolate;overflow:hidden;transition:background .25s,box-shadow .25s,transform .25s}
+.btn.primary::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;background:conic-gradient(from var(--button-light-angle),transparent 0deg,transparent 275deg,#e9785f33 307deg,#f8c6b3bb 328deg,#f2bb5588 337deg,transparent 357deg);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;animation:button-border-light 5.5s linear infinite;opacity:.8}
+.btn.primary:hover{background:#5b3bc7;transform:translateY(-1px);box-shadow:0 4px 14px #6646d81c,inset 0 0 14px #f8c6b30c}.btn.primary:hover::before{opacity:1;animation-duration:3.8s}.btn.primary:active{transform:none}.btn.primary .cta-arrow{width:17px;height:17px;transform:none;transition:translate .25s}.btn.primary:hover .cta-arrow{translate:2px 0}
+@keyframes button-border-light{to{--button-light-angle:360deg}}
+.motion-paused .btn.primary::before{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.btn.primary::before{animation:none;opacity:.55}.btn.primary,.btn.primary .cta-arrow{transition:none}.btn.primary:hover{transform:none}.btn.primary:hover .cta-arrow{translate:none}}

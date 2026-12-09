@@ -1,0 +1,7 @@
+/* Shared desktop rhythm; hero sections and site chrome keep their own spacing. */
+@media (min-width: 1024px) {
+  main > section:not(.hero):not(.hero-studio) {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+}
