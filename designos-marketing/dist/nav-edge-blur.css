@@ -1,0 +1,24 @@
+/* Progressive scroll-edge blur: strongest behind navigation, clear at the lower edge. */
+.nav-wrap{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;isolation:isolate}
+.nav-wrap.scrolled{box-shadow:none;border-bottom:0}
+.nav-wrap:before{content:'';position:absolute;inset:0 0 auto;height:calc(100% + 96px);z-index:-1;background:linear-gradient(to bottom,#faf9f766 0%,#faf9f740 28%,#faf9f71f 46%,#faf9f70d 64%,#faf9f700 100%);pointer-events:none}
+.nav-edge-blur{position:absolute;inset:0 0 auto;height:calc(100% + 96px);pointer-events:none;z-index:-2;opacity:0;transition:opacity .25s ease}
+.scrolled .nav-edge-blur{opacity:1}
+.nav-edge-blur:after{content:'';position:absolute;inset:0;background:none}
+.nav-edge-blur>span{position:absolute;inset:0;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 var(--solid),#000b calc(var(--solid) + (var(--end) - var(--solid)) * .3),#0004 calc(var(--solid) + (var(--end) - var(--solid)) * .65),#0000 var(--end));mask-image:linear-gradient(to bottom,#000 0%,#000 var(--solid),#000b calc(var(--solid) + (var(--end) - var(--solid)) * .3),#0004 calc(var(--solid) + (var(--end) - var(--solid)) * .65),#0000 var(--end));backdrop-filter:blur(var(--blur));-webkit-backdrop-filter:blur(var(--blur))}
+.nav-edge-blur>span:nth-child(1){--blur:1px;--solid:35%;--end:100%}
+.nav-edge-blur>span:nth-child(2){--blur:2px;--solid:28%;--end:92%}
+.nav-edge-blur>span:nth-child(3){--blur:4px;--solid:20%;--end:82%}
+.nav-edge-blur>span:nth-child(4){--blur:8px;--solid:12%;--end:72%}
+.nav-edge-blur>span:nth-child(5){--blur:12px;--solid:0%;--end:62%}
+.nav-wrap .nav,.nav-wrap .mobile-menu{position:relative;z-index:1}
+@media(max-width:600px){.nav-edge-blur,.nav-wrap:before{height:calc(100% + 72px)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.nav-wrap:before{background:#faf9f7f5}.nav-edge-blur{display:none}}
+@media(prefers-reduced-motion:reduce){.nav-edge-blur{transition:none}}
+/* Dark sections supply their own color through the blur, without a white wash. */
+.nav-wrap.nav-over-dark:before{background:linear-gradient(to bottom,#14101e66 0%,#14101e40 28%,#14101e1f 46%,#14101e0d 64%,#14101e00 100%)}
+.nav-over-dark .brand,.nav-over-dark .nav-links,.nav-over-dark .text-button{color:#f5f1fc}
+.nav-over-dark .nav-links a:after{background:#d9c9f7}
+.nav-over-dark .menu-toggle{background:#241c33b3;color:#f5f1fc;border-color:#ffffff24}
+.nav-over-dark .mobile-menu{background:#14101ef5;color:#f5f1fc}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.nav-wrap.nav-over-dark:before{background:linear-gradient(#14101ef2 0%,#14101eb3 45%,#14101e00 100%)}}

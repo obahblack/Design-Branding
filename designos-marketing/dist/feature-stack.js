@@ -20,3 +20,35 @@
  const viewport=document.querySelector('.stack-store-scroll'),page=document.querySelector('.stack-store-page'),space=document.querySelector('.stack-store-space');
  const size=()=>{const scale=viewport.clientWidth/720;page.style.setProperty('--store-scale',String(scale));space.style.height=`${page.offsetHeight*scale}px`;};new ResizeObserver(size).observe(viewport);size();
 })();
+
+
+// Slow storefront tour; direct user interaction always takes priority.
+(() => {
+ const viewport=document.querySelector('.stack-store-scroll');if(!viewport)return;
+ const stage=viewport.closest('.stack-store-stage'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let visible=false,resumeAt=0,last=performance.now(),position=viewport.scrollTop,endAt=0,returnAt=0,returnFrom=0,holding=false;
+ const defer=()=>{resumeAt=performance.now()+5000;position=viewport.scrollTop;endAt=0;returnAt=0;};
+ ['wheel','touchstart','touchmove','keydown'].forEach(type=>viewport.addEventListener(type,defer,{passive:true}));
+ viewport.addEventListener('pointerdown',()=>{holding=true;defer();});
+ addEventListener('pointerup',()=>{if(holding){holding=false;defer();}});
+ new IntersectionObserver(entries=>{
+  const next=entries[0].isIntersecting&&entries[0].intersectionRatio>=.4;
+  if(next&&!visible){resumeAt=performance.now()+2500;position=viewport.scrollTop;}
+  visible=next;
+ },{threshold:[0,.4]}).observe(stage);
+ function tick(now){
+  const dt=Math.min(now-last,50);last=now;
+  if(visible&&!holding&&!document.hidden&&!reduce.matches&&!document.body.classList.contains('motion-paused')&&now>=resumeAt){
+   const max=Math.max(0,viewport.scrollHeight-viewport.clientHeight);
+   if(returnAt){
+    const t=Math.min(1,(now-returnAt)/1100),e=t*t*(3-2*t);viewport.scrollTop=returnFrom*(1-e);position=viewport.scrollTop;
+    if(t===1){returnAt=0;endAt=0;resumeAt=now+2500;}
+   }else if(viewport.scrollTop>=max-1){
+    if(!endAt)endAt=now;
+    if(now-endAt>1800){returnAt=now;returnFrom=viewport.scrollTop;}
+   }else{position=Math.max(position,viewport.scrollTop)+dt*.022;viewport.scrollTop=Math.min(max,position);}
+  }
+  requestAnimationFrame(tick);
+ }
+ requestAnimationFrame(tick);
+})();
