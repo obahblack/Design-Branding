@@ -66,3 +66,5 @@ body.page-team{background:#fff}.page-team .team-profiles,.page-team .team-profil
 
 /* Department spacing is measured from badge bottoms to the next heading. */
 .page-team .lanyard-department{padding:0!important;margin:0 0 72px}.page-team .lanyard-rail{padding-bottom:0}.page-team .lanyard-member{padding-bottom:0}.page-team .lanyard-department:last-child{margin-bottom:0}
+
+.footer-socials{display:flex;align-items:center;gap:20px;margin-top:24px}.footer-social{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px}.footer-social svg{display:block;width:22px;height:22px}.footer-social[aria-label="Instagram"]{color:#e4405f}
